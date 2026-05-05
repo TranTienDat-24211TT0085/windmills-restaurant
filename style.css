@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.wrapper {
+    flex: 1;
+}
+
+.menu {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 10%;
+}
+
+.menu a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: black;
+}
+
+.menu a.active {
+    color: orange;
+    border-bottom: 2px solid orange;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto; /* 🔥 sửa: bỏ margin trên dưới */
+}
+
+.top {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.logo {
+    width: 30%;
+}
+
+.logo img {
+    width: 100%;
+}
+
+.right {
+    width: 70%;
+}
+
+.banner img {
+    width: 100%;
+}
+
+.top-box {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    background: #eee;
+    padding: 20px;
+}
+
+.top-box h3 {
+    margin-bottom: 10px;
+}
+
+.line {
+    width: 80%;
+    margin: 10px auto; /* 🔥 sửa: giảm khoảng trắng */
+}
+
+.foods {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    margin-bottom: 0; /* 🔥 thêm: không tạo khoảng trống */
+}
+
+.food {
+    background: white;
+    padding: 15px;
+}
+
+.food img {
+    width: 100%;
+    border: 2px solid #ddd;
+}
+
+.food h3 {
+    color: orange;
+    margin: 10px 0;
+}
+
+.copy {
+    text-align: center;
+    padding: 12px;
+    background: #ddd;
+
+    margin-top: 0; 
+}
+.page {
+    min-height: calc(100vh - 120px); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
